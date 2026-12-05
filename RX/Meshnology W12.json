@@ -1,6 +1,8 @@
 {
     "serial_rx": 44,
     "serial_tx": 43,
+    "serial1_rx": 5,
+    "serial1_tx": 6,
 
     "radio_miso": 11,
     "radio_mosi": 10,
