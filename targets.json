@@ -3179,6 +3179,20 @@
             }
         }
     },
+    "meshnology": {
+        "name": "Meshnology",
+        "rx_900": {
+            "w12": {
+                "product_name": "Meshnology W12 900MHz RX",
+                "lua_name": "Meshnology W12",
+                "layout_file": "Meshnology W12.json",
+                "upload_methods": ["uart", "wifi", "betaflight"],
+                "min_version": "4.2.0",
+                "platform": "esp32-s3",
+                "firmware": "Unified_ESP32S3_LR2021_RX"
+            }
+        }
+    },
     "namimnorc": {
         "name": "NamimnoRC",
         "tx_900": {

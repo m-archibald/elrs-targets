@@ -1,0 +1,30 @@
+{
+    "serial_rx": 44,
+    "serial_tx": 43,
+
+    "radio_miso": 11,
+    "radio_mosi": 10,
+    "radio_sck": 9,
+
+    "radio_busy": 13,
+    "radio_dio1": 14,
+    "radio_nss": 8,
+    "radio_rst": 12,
+
+    "radio_rfsw_ctrl": [16, 8, 0, 255, 4, 4, 6],
+    "radio_dcdc": true,
+
+    "power_enable": 4,
+    "power_min": 0,
+    "power_high": 3,
+    "power_max": 3,
+    "power_default": 2,
+    "power_control": 0,
+    "power_values": [-14, -6, 0, 6],
+    "power_lna_gain": 12,
+
+    "led_rgb": 46,
+    "led_rgb_isgrb": true,
+
+    "button": 0
+}
